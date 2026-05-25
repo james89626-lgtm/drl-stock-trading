@@ -1,0 +1,31 @@
+# Cache and data
+cache/
+*.parquet
+*.pkl
+
+# Results (keep results_2019_2024, exclude others)
+results/
+results_2016_2020/
+
+# Report files
+report.tex
+report.docx
+make_report_docx.py
+coursework.pdf
+rl.pdf
+
+# Test scripts
+test_djia_bnh.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/

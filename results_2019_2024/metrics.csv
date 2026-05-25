@@ -1,0 +1,7 @@
+Label,Total Return,Annual Return,Volatility,Sharpe Ratio,Sortino Ratio,Max Drawdown,Calmar Ratio
+DRL Ensemble,60.00%,8.30%,16.07%,0.428,0.556,-20.63%,0.403
+S&P 500 (^GSPC),135.33%,15.37%,20.13%,0.693,0.843,-33.92%,0.453
+Equal-Weight (no rebal),55.58%,7.79%,19.97%,0.355,0.380,-29.27%,0.266
+Equal-Weight (qtrly rebal),97.32%,12.22%,18.59%,0.579,0.698,-29.22%,0.418
+Value-Weight (no rebal),36.31%,5.40%,19.88%,0.244,0.258,-33.60%,0.161
+Value-Weight (qtrly rebal),50.46%,7.18%,20.33%,0.324,0.351,-33.58%,0.214

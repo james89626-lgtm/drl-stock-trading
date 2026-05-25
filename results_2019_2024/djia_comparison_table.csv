@@ -1,0 +1,14 @@
+,Cumulative Return,Annual Return,Annual Volatility,Sharpe Ratio,Sortino Ratio,Max Drawdown
+Ensemble (paper),70.4%,13.0%,9.7%,1.30,—,-9.7%
+PPO (paper),83.0%,15.0%,13.6%,1.10,—,-23.7%
+A2C (paper),60.0%,11.4%,10.4%,1.12,—,-10.2%
+DDPG (paper),54.8%,10.5%,12.3%,0.87,—,-14.8%
+Min-Variance (paper),31.7%,6.5%,17.8%,0.45,—,-34.3%
+DJIA index (paper),38.6%,7.8%,20.1%,0.47,—,-37.1%
+Equal-weight  (no rebal),58.5%,11.2%,19.4%,0.64,0.71,-34.2%
+Equal-weight  (qtrly rebal),58.3%,11.2%,19.3%,0.64,0.71,-34.9%
+Value-weight  (no rebal),40.4%,8.1%,20.0%,0.49,0.55,-34.3%
+Value-weight  (qtrly rebal),40.8%,8.2%,19.9%,0.50,0.55,-34.2%
+Price-weight  (no rebal),46.2%,9.1%,20.5%,0.53,0.57,-38.3%
+Price-weight  (qtrly rebal),46.2%,9.1%,20.5%,0.53,0.57,-38.3%
+Price-Weighted DJIA (^DJI),39.2%,7.9%,20.0%,0.48,0.52,-37.1%
